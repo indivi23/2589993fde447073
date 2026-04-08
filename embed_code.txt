@@ -1,0 +1,9 @@
+Video URL:
+https://indivi23.github.io/player/?list=https://raw.githubusercontent.com/indivi23/2589993fde447073/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://indivi23.github.io/player/?list=https://raw.githubusercontent.com/indivi23/2589993fde447073/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - hin (Toonworld4all.me): https://user-images.dizzyhost.tech/subtitles/af126adab02f7e9c060e72663f43575f.ass
+  - eng (Toonworld4all.me): https://user-images.dizzyhost.tech/subtitles/b2068cce5864f1038790528ccd5eb5eb.srt
